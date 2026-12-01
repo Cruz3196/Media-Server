@@ -33,11 +33,7 @@
 - 📱 **Watch from anywhere** on your phone, smart TV or laptop, privately through Tailscale with no open router ports
 
 
-## ✨ Overview
-
-Hi, I'm Cruz, a Computer Science student at Western Governors University. 
-I built this project to get familiar with the Linux Command-Line Interface (CLI) to help prep for my LPI Linux Essentials (010-160) 
-certification and to stop paying for streaming subscriptions. 😃
+## ⚪  Overview
 
 For this project, I'm using a **Raspberry Pi 5 (aarch64)** with a **500 GB external hard drive**,
 connected to my router by Ethernet for a stable connection. That's all the hardware you need to
