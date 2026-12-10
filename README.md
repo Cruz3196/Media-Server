@@ -44,7 +44,7 @@ through Tailscale, at home or away.
 
 ## 📚 Technical Guide
 
-> **Before you start:** (Purchase [SSD](https://www.amazon.com/Samsung-Internal-Creators-MZ-77E1T0B-AM/dp/B08QBJ2YMG)) and (Mount external drive at `/mnt/hd1` [Learn how to mount external drive](https://www.youtube.com/watch?v=eQZdPlMH-X8)).
+> **Before you start:** (Purchase [SSD](https://www.amazon.com/Samsung-Internal-Creators-MZ-77E1T0B-AM/dp/B08QBJ2YMG)) and (Mount external drive at `/mnt/hd1` [Learn how to mount](https://www.youtube.com/watch?v=eQZdPlMH-X8)).
 
 ### 1. Install Docker
 ```bash
