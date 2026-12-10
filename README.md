@@ -35,7 +35,7 @@
 
 ## ⚪  Overview
 
-For this project, I'm using a **Raspberry Pi 5 (aarch64)** with a **500 GB external hard drive**,
+For this project, I'm using a **Raspberry Pi 5 (aarch64)** with a **Samsung SSD 870 EVO SATA III 1TB**,
 connected to my router by Ethernet for a stable connection. That's all the hardware you need to
 get started, by the end, you'll have a private media server that automatically organizes your
 library, keeps your download traffic behind a VPN, and streams securely to your phone or smart TV
@@ -44,7 +44,7 @@ through Tailscale, at home or away.
 
 ## 📚 Technical Guide
 
-> **Before you start:** (Purchase [External Drive](https://www.amazon.com/dp/B0DWRL81G5?lv=shuf&rsd=zWQy3SdsY5TgfZy%2FliQTAg5Fxv95YqcOR8suK9cNR%2BMeIhxuuUtgskVo0VXX0Cmo%2Bh7v2uKQKa%2BAV%2F1WcGMQ2P4zUSBYwmitVe2V38k2aT2zKnFe2rfFh%2Bhzr9QC5Uw%3D&newPreview=2&edk=AQIDAHi1lw%2FM8UbbSMD9ScOOFEmBMHMthHeEhqDaQYPJUAX3jQHMFyBLepLHiNo%2B%2BeKa%2FJUSAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMcL76QsIyjk4yownKAgEQgDtK8Xas8UF69oDLD4%2FiWYspBPg%2BHBEKPeC%2BOeyS%2B8AGDpHz3n8sGnffGtme9MkdoOnKt7eQjIjwrSOV8Q%3D%3D&social_share=cm_sw_r_cso_sms_apin_dp_QTPQEF07GVCACD3AGVMB_1&channelId=704&ref_=cm_sw_r_cso_sms_apin_dp_QTPQEF07GVCACD3AGVMB_1&plpRedirect=mhFallback&th=1)) and (Mount external drive at `/mnt/hd1` [Learn how to mount external drive](https://www.youtube.com/watch?v=eQZdPlMH-X8)).
+> **Before you start:** (Purchase [External Drive](https://www.amazon.com/Samsung-Internal-Creators-MZ-77E1T0B-AM/dp/B08QBJ2YMG)) and (Mount external drive at `/mnt/hd1` [Learn how to mount external drive](https://www.youtube.com/watch?v=eQZdPlMH-X8)).
 
 ### 1. Install Docker
 ```bash
